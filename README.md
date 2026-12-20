@@ -7,5 +7,5 @@
 5.  还有deepseek的开源与普及，感谢你们真挚的工作。
 6.  希望有人复用llvm原理做出一个可以用于承载平衡三进制，灵犀指令集，提示词编译器org-elisp-org llvm复用版，汉字的算力集群中心化节点的编译器吧，这玩意只能让deepseek-r1:8b规模大模型消费级显卡单卡16g运行内存，4g swap 8g显存 ollama vulkan版本地部署承载我国的五行算法而已，llvm复用版可以承载中医算法。
 7.  我试用过pi agent 我这破配置只能玩8b不够用，输出结果还是奇奇怪怪的。
-8.  感谢 GPL3 协议开源的 [emacs-gfx](https://github.com/emacs-gfx)项目，它的pdf模拟能力提供了pdf论文直接在纸上运行模拟的可能。
+8.  感谢 GPL3 协议开源的 [emacs-gfx](https://github.com/emacs-gfx)项目，它的pdf模拟能力提供了pdf论文直接在纸上运行模拟的可能。我放弃了塞不进去，我还是回退最开始的版本吧，只处理提示词~
 9.  原来lisp编程只需要确定断点和连接点就好了,写成eval函数自指递归自动收束宏的用量。
